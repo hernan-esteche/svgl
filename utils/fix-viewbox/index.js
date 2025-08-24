@@ -5,6 +5,7 @@ const { join } = require('path');
 
 // 🔎 Settings:
 const dir = '../../static/library';
+const a = 2;
 
 async function fixViewbox() {
   const files = await readdir(dir);
